@@ -12,7 +12,7 @@ const Footer = () => {
           transition={{ duration: 0.6 }}
           className="text-center"
         >
-          <p className="text-slate-400 flex items-center justify-center space-x-2">
+          {/* <p className="text-slate-400 flex items-center justify-center space-x-2">
             <span>Designed & Built with</span>
             <motion.span
               animate={{
@@ -27,7 +27,7 @@ const Footer = () => {
               <Heart className="w-4 h-4 text-red-500 fill-red-500" />
             </motion.span>
             <span>by Deekshitha Sagiraju</span>
-          </p>
+          </p> */}
           <p className="text-slate-500 text-sm mt-2">
             © {new Date().getFullYear()} All rights reserved.
           </p>

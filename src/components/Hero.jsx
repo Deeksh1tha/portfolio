@@ -4,9 +4,9 @@ import { Github, Linkedin, Mail, Phone, ChevronDown } from 'lucide-react'
 
 const Hero = () => {
   const socialLinks = [
-    { icon: Github, href: 'https://github.com/DeekshithaSagiraju', label: 'GitHub' },
-    { icon: Linkedin, href: 'https://linkedin.com/in/DeekshithaSagiraju', label: 'LinkedIn' },
-    { icon: Mail, href: 'mailto:sagirajudeekshitha56@gmail.com', label: 'Email' },
+    { icon: Github, href: 'https://github.com/Deeksh1tha', label: 'GitHub' },
+    { icon: Linkedin, href: 'https://linkedin.com/in/deekshitha-sagiraju-bb438a257', label: 'LinkedIn' },
+    { icon: Mail, href: 'mailto:sldeekshitha456@gmail.com', label: 'Email' },
   ]
 
   return (
@@ -39,7 +39,7 @@ const Hero = () => {
         />
         
         {/* Decorative Illustrations */}
-        <motion.div
+        {/* <motion.div
           animate={{ 
             y: [0, -20, 0],
             rotate: [0, 5, 0]
@@ -52,9 +52,9 @@ const Hero = () => {
             <circle cx="60" cy="60" r="35" fill="#e7d3d3" opacity="0.6"/>
             <circle cx="60" cy="60" r="20" fill="#dec3c3" opacity="0.6"/>
           </svg>
-        </motion.div>
+        </motion.div> */}
         
-        <motion.div
+        {/* <motion.div
           animate={{ 
             y: [0, 15, 0],
             rotate: [0, -5, 0]
@@ -66,7 +66,7 @@ const Hero = () => {
             <path d="M50 10 L90 90 L10 90 Z" fill="#f0e4e4" opacity="0.5"/>
             <path d="M50 30 L75 75 L25 75 Z" fill="#e7d3d3" opacity="0.5"/>
           </svg>
-        </motion.div>
+        </motion.div> */}
       </div>
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">

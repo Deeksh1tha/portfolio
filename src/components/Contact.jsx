@@ -29,8 +29,8 @@ const Contact = () => {
     {
       icon: Mail,
       title: 'Email',
-      value: 'sagirajudeekshitha56@gmail.com',
-      href: 'mailto:sagirajudeekshitha56@gmail.com',
+      value: 'sldeekshitha456@gmail.com',
+      href: 'mailto:sldeekshitha456@gmail.com',
       gradient: 'from-blue-500 to-cyan-500'
     },
     {
@@ -53,13 +53,13 @@ const Contact = () => {
     {
       icon: Github,
       name: 'GitHub',
-      href: 'https://github.com/DeekshithaSagiraju',
+      href: 'https://github.com/Deeksh1tha',
       gradient: 'from-slate-500 to-slate-700'
     },
     {
       icon: Linkedin,
       name: 'LinkedIn',
-      href: 'https://linkedin.com/in/DeekshithaSagiraju',
+      href: 'https://linkedin.com/in/deekshitha-sagiraju-bb438a257',
       gradient: 'from-blue-500 to-blue-700'
     }
   ]
@@ -131,7 +131,7 @@ const Contact = () => {
                 </div>
               </div>
 
-              <div>
+              <div className="mt-12">
                 <h3 className="text-2xl font-bold text-slate-800 mb-6">Connect With Me</h3>
                 <div className="flex space-x-4">
                   {socialLinks.map((social, index) => (
@@ -150,13 +150,13 @@ const Contact = () => {
                 </div>
               </div>
 
-              <div className="card-gradient rounded-2xl p-6">
+              {/* <div className="card-gradient rounded-2xl p-6">
                 <h4 className="text-lg font-bold text-slate-800 mb-3">Let's Create Something Amazing!</h4>
                 <p className="text-slate-600 text-sm leading-relaxed">
                   Whether you have a project in mind, want to collaborate, or just want to say hi, 
                   I'd love to hear from you. Drop me a message and I'll get back to you as soon as possible!
                 </p>
-              </div>
+              </div> */}
             </motion.div>
 
             {/* Contact Form */}
